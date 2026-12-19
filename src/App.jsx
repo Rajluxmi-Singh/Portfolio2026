@@ -1,8 +1,9 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
-import Experience from "./components/Experience";
 import Projects from "./components/Projects";
+import Experience from "./components/Experience";
+import Gallery from "./components/Gallery";
 import Skills from "./components/Skills";
 import Footer from "./components/Footer";
 import "./styles.css";
@@ -13,8 +14,9 @@ export default function App() {
       <Navbar />
       <Hero />
       <About />
-      <Experience />
       <Projects />
+      <Experience />
+      <Gallery />
       <Skills />
       <Footer />
     </>

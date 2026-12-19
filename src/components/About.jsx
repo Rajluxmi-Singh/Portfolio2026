@@ -1,31 +1,79 @@
 import AnimatedSection from "./AnimatedSection";
+import ContactLink from "./ContactLink";
+
+const facts = [
+  {
+    label: "Education",
+    value: "B.Tech in Information Technology, Jaypee University of Information Technology (May 2026)",
+  },
+  {
+    label: "Now",
+    value: "Digital Specialist Engineer at Infosys, in Infosys Quality Engineering (IQE)",
+  },
+  {
+    label: "Before",
+    value: "UI/UX intern at SMC Global Securities, product management intern at FluxGen, QA testing consultant at Sirion Labs",
+  },
+  {
+    label: "Built",
+    value: "SpendWise, a MERN finance dashboard, and Obscura, an accessible Android launcher",
+  },
+];
 
 export default function About() {
   return (
     <AnimatedSection>
       <section id="about" className="about-section">
         <div className="about-grid">
-
           <div className="about-image">
-            {/* Replace with your actual image */}
             <img src="/photo.jpg" alt="Rajluxmi Singh" />
           </div>
 
-          <div>
+          <div className="about-text">
             <h2>About Me</h2>
-            <p>
-             I’m a B.Tech student with a strong interest in building meaningful digital products at the intersection of design, product strategy and technology.
 
-My experience spans UI/UX design, product documentation and full-stack development projects. I’ve worked on enterprise dashboards, financial reporting systems, chatbot redesigns and web-based applications where I translated business requirements into structured, intuitive user experiences. Through these projects, I learned how to think beyond screens: defining user flows, identifying friction points, prioritizing features and aligning design decisions with business goals.
-
-Alongside design and product exposure, I’ve developed technical projects using the MERN stack, which has strengthened my understanding of system architecture, APIs, databases and real-world implementation constraints. This cross-functional exposure helps me collaborate effectively with developers while maintaining a user-first perspective.
-
-I’m naturally analytical, detail-oriented and curious. I enjoy breaking down complex problems, structuring ambiguity and building solutions that are not just functional, but purposeful.
-
-My goal is to continue growing in roles where I can contribute to product development holistically understanding the user, defining the problem and helping build scalable digital solutions.
+            <p className="about-lead">
+              Hi, I'm Rajluxmi Singh, a software engineer who likes building
+              things that are useful, reliable and easy to use.
             </p>
-          </div>
 
+            <p>
+              I graduated in May 2026 with a B.Tech in Information Technology
+              from Jaypee University of Information Technology. I joined
+              Infosys as a trainee, trained in the AI stream, and now work full
+              time as a Digital Specialist Engineer in Infosys Quality
+              Engineering, where I help make software better before it reaches
+              its users.
+            </p>
+
+            <p>
+              My path into engineering has been a little unusual, and I think
+              that's my strength. I've worked in UI/UX, product management and
+              QA, so I look at a product from every side: how it should look
+              and feel, what problem it solves, and whether it holds up when
+              real people use it.
+            </p>
+
+            <p>
+              I put those ideas into practice in my own projects. Building
+              Obscura taught me that good design is about who you build for,
+              not only how it looks. I'm always keen to learn new tools, take
+              on harder problems and work with people who care about quality.
+            </p>
+
+            <dl className="about-facts">
+              {facts.map((f) => (
+                <div key={f.label} className="about-fact">
+                  <dt>{f.label}</dt>
+                  <dd>{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+
+            <div className="about-actions">
+              <ContactLink className="primary-btn">Get in touch</ContactLink>
+            </div>
+          </div>
         </div>
       </section>
     </AnimatedSection>

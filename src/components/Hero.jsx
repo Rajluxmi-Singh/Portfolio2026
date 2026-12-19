@@ -1,5 +1,6 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
+import ResumeLink from "./ResumeLink";
 
 export default function Hero() {
   const ref = useRef(null);
@@ -39,14 +40,13 @@ export default function Hero() {
               className="primary-btn">
               Explore My Behance
             </a>
-            <a
-              href="/resume.pdf"
+            <ResumeLink
               target="_blank"
               rel="noopener noreferrer"
               className="secondary-btn"
             >
               View Resume
-            </a>
+            </ResumeLink>
           </div>
         </motion.div>
       </div>
