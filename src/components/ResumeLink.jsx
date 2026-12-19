@@ -207,7 +207,7 @@ export default function ResumeLink({
                   overflow: "hidden",
                   outline: "none",
                   color: "#EDECCF",
-                  background: "#3F2548",
+                  background: "#162127",
                   border: "1px solid rgba(200, 199, 147, 0.35)",
                   borderRadius: 16,
                   boxShadow: "0 24px 60px rgba(0, 0, 0, 0.5)",
@@ -267,7 +267,7 @@ export default function ResumeLink({
                     flex: 1,
                     overflowY: "auto",
                     padding: 16,
-                    background: "#24201A",
+                    background: "rgba(12, 21, 25, 0.45)",
                     display: pdfData && status !== "unreadable" ? "block" : "none",
                   }}
                 />
