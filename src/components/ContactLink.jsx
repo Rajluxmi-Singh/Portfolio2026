@@ -74,7 +74,7 @@ export default function ContactLink({ children = "Contact", className }) {
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                padding: 24,
+                padding: 16,
                 pointerEvents: "none",
               }}
             >
@@ -104,7 +104,7 @@ export default function ContactLink({ children = "Contact", className }) {
                   position: "relative",
                   width: "100%",
                   maxWidth: 480,
-                  padding: "52px 40px 40px",
+                  padding: "52px clamp(20px, 6vw, 40px) 36px",
                   textAlign: "center",
                   outline: "none",
                   color: "#F1E3D6",

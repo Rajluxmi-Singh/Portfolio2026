@@ -16,10 +16,10 @@ const experiences = [
     summary:
       "Joined as a trainee, trained in the AI stream, and now work full time in Infosys Quality Engineering (IQE).",
     highlights: [
-      "Add what you work on in IQE here.",
-      "Add a result or responsibility here.",
+      "",
+      "",
     ],
-    skills: ["AI", "Quality Engineering"],
+    skills: ["AI", "LangGraph", "Quality Engineering"],
   },
   {
     id: "sirion",
@@ -30,10 +30,10 @@ const experiences = [
     logo: "/sirion.jpg",
     summary: "Four-month contract role focused on software quality and testing.",
     highlights: [
-      "Add the product or features you tested here.",
-      "Add a result or tool you used here.",
+      "Tested features of a contract lifecycle management platform across functional testing.",
+      "Wrote and executed 100+ test cases and logged defects with clear steps to reproduce, working with developers to get them fixed.",
     ],
-    skills: ["QA Testing"],
+    skills: ["QA Testing", "Test Cases", "Bug Tracking"],
   },
   {
     id: "fluxgen",
@@ -44,10 +44,10 @@ const experiences = [
     logo: "/fluxgen.png",
     summary: "Product management internship.",
     highlights: [
-      "Add what you owned or shipped here.",
-      "Add a result or number here.",
-    ],
-    skills: ["Product Management"],
+      "Worked with customers to define requirements for AquaGen dashboard.",
+      "Wrote a PRD and helped prioritize work.",
+      ],
+      skills: ["Product Management", "User Research", "Roadmapping"],
   },
   {
     id: "smc",
@@ -58,10 +58,10 @@ const experiences = [
     logo: "/smc.png",
     summary: "UI/UX design internship at a securities firm.",
     highlights: [
-      "Add the screens or flows you designed here.",
-      "Add the tools you used here.",
+      "Designed screens for custom WhatsApp Business chat experience in Figma.",
+      "Built wireframes and prototypes and refined them based on [feedback / user testing]."
     ],
-    skills: ["UI/UX", "Figma"],
+skills: ["UI/UX", "Figma", "Wireframing"],
   },
 ];
 
@@ -128,8 +128,8 @@ export function ExperienceThumbs({ items }) {
             whileFocus="hover"
             whileTap={{ scale: 0.98 }}
             variants={{
-              rest: { y: 0, borderColor: "rgba(200, 199, 147, 0.2)" },
-              hover: { y: -8, borderColor: "rgba(200, 199, 147, 0.9)" },
+              rest: { y: 0, borderColor: "rgba(207, 157, 123, 0.2)" },
+              hover: { y: -8, borderColor: "rgba(207, 157, 123, 0.9)" },
             }}
             transition={{ duration: 0.25 }}
           >
@@ -165,7 +165,7 @@ export function ExperienceThumbs({ items }) {
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                padding: 24,
+                padding: 16,
                 pointerEvents: "none",
               }}
             >
@@ -176,7 +176,7 @@ export function ExperienceThumbs({ items }) {
                   position: "absolute",
                   inset: 0,
                   pointerEvents: "auto",
-                  background: "rgba(36, 32, 26, 0.55)",
+                  background: "rgba(12, 21, 25, 0.55)",
                   backdropFilter: "blur(10px)",
                   WebkitBackdropFilter: "blur(10px)",
                 }}
@@ -197,6 +197,13 @@ export function ExperienceThumbs({ items }) {
                   position: "relative",
                   width: "100%",
                   maxWidth: 640,
+                  overflow: "hidden",
+                  outline: "none",
+                  color: "#F1E3D6",
+                  background: "#162127",
+                  border: "1px solid rgba(207, 157, 123, 0.35)",
+                  borderRadius: 16,
+                  boxShadow: "0 24px 60px rgba(0, 0, 0, 0.5)",
                   pointerEvents: "auto",
                 }}
               >
@@ -204,6 +211,7 @@ export function ExperienceThumbs({ items }) {
                   className="exp-close"
                   onClick={() => setOpenId(null)}
                   aria-label="Close"
+                  style={{ position: "absolute", top: 16, right: 16 }}
                 >
                   <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
                     <path

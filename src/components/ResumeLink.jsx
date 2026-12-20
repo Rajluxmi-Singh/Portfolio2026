@@ -19,7 +19,7 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = workerUrl;
      </ResumeLink>
 */
 
-const linkStyle = { color: "#C8C793", textDecoration: "none" };
+const linkStyle = { color: "#CF9D7B", textDecoration: "none" };
 
 export default function ResumeLink({
   children = "Resume",
@@ -170,7 +170,7 @@ export default function ResumeLink({
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                padding: 24,
+                padding: 12,
                 pointerEvents: "none",
               }}
             >
@@ -180,7 +180,7 @@ export default function ResumeLink({
                   position: "absolute",
                   inset: 0,
                   pointerEvents: "auto",
-                  background: "rgba(36, 32, 26, 0.55)",
+                  background: "rgba(12, 21, 25, 0.55)",
                   backdropFilter: "blur(10px)",
                   WebkitBackdropFilter: "blur(10px)",
                 }}
@@ -206,9 +206,9 @@ export default function ResumeLink({
                   flexDirection: "column",
                   overflow: "hidden",
                   outline: "none",
-                  color: "#EDECCF",
+                  color: "#F1E3D6",
                   background: "#162127",
-                  border: "1px solid rgba(200, 199, 147, 0.35)",
+                  border: "1px solid rgba(207, 157, 123, 0.35)",
                   borderRadius: 16,
                   boxShadow: "0 24px 60px rgba(0, 0, 0, 0.5)",
                   pointerEvents: "auto",
@@ -219,14 +219,15 @@ export default function ResumeLink({
                   style={{
                     position: "relative",
                     display: "flex",
+                    flexWrap: "wrap",
                     alignItems: "center",
                     justifyContent: "space-between",
-                    gap: 16,
-                    padding: "14px 72px 14px 24px",
-                    borderBottom: "1px solid rgba(200, 199, 147, 0.25)",
+                    gap: "8px 16px",
+                    padding: "14px 64px 14px 20px",
+                    borderBottom: "1px solid rgba(207, 157, 123, 0.25)",
                   }}
                 >
-                  <h2 style={{ margin: 0, fontSize: 22, color: "#EDECCF" }}>
+                  <h2 style={{ margin: 0, fontSize: 22, color: "#F1E3D6" }}>
                     Resume
                   </h2>
                   <div style={{ display: "flex", gap: 18, fontSize: 14 }}>
@@ -267,7 +268,7 @@ export default function ResumeLink({
                     flex: 1,
                     overflowY: "auto",
                     padding: 16,
-                    background: "rgba(12, 21, 25, 0.45)",
+                    background: "#0C1519",
                     display: pdfData && status !== "unreadable" ? "block" : "none",
                   }}
                 />
@@ -281,7 +282,7 @@ export default function ResumeLink({
                       justifyContent: "center",
                       padding: 32,
                       textAlign: "center",
-                      color: "#C8C793",
+                      color: "#CF9D7B",
                     }}
                   >
                     {message}
